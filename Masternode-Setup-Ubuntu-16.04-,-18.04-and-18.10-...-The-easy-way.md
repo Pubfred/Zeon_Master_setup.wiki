@@ -11,7 +11,7 @@ to need a different IP for each masternode)
 
 
 
-## Setup VPS Ubuntu 16.04 or 18.04
+## Setup VPS Ubuntu 16.04 ,  18.04 or 18.10
 
 Login to your Vps ... 
 
