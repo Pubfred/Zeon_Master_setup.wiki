@@ -2,7 +2,7 @@
 
 First choose a VPS provider with IPV6 like Vultr 
 
-<a href="https://www.vultr.com/?ref=7587756"><img src="/img/vultr_35.png"></a>
+<a href="https://www.vultr.com/?ref=7587756"><img src="https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/vultr_35.png"></a>
 
 
 git clone https://github.com/Pubfred/Zeon_Master_setup.git
