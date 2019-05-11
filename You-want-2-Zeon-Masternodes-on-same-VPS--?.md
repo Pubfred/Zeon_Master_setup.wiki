@@ -24,19 +24,22 @@ zeon-cli stop
 
 mv $HOME/.zeon  $HOME/.zeon2
 
-sudo  echo "zeoncli2='zeon-cli -datadir=~/.zeon2'" >>  ~/.bash_aliases
+sudo  echo "alias zeoncli2='zeon-cli -datadir=$HOME/.zeon2'" >>  ~/.bash_aliases
 
-sudo  echo "zeond2='zeond -datadir=~/.zeon2 -daemon'" >>  ~/.bash_aliases
+sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_aliases
 
-. ~/.bash_aliases
+. ~/.bashrc
 
-      (do not forget the dot  . ~/.bash_aliases )
+      (do not forget the dot  . ~/.bashrc )
      
 # 2 : Install the second Masternode
     bash Zeon_Master_setup_ipv6.sh
 
 # 3 : Type this commands 
 zeond2
+
+(crontab -l ; echo "@reboot sleep 30 && zeond2") | sort - | uniq - | crontab - 
+
 
 # Easy , right ? 
 
