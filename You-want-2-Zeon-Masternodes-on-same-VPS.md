@@ -49,7 +49,7 @@ bash nodemon.sh 10   (for first masternode )
 
 bash nodemon.sh 10  2  (for second masternode ) 
 
- ![ipv4](../blob/master/img/Masternode_ipv4.png "Masternode_ipv4") ![ipv6](../blob/master/img/Masternode_ipv6.png "Masternode_ipv6")
+ ![ipv4](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv4.png "Masternode_ipv4") ![ipv6](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv6.png "Masternode_ipv6")
 
 
 
