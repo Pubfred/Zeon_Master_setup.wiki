@@ -49,7 +49,7 @@ bash nodemon.sh 10   (for first masternode )
 
 bash nodemon.sh 10  2  (for second masternode ) 
 
- ![alt-text-1](image1.png "title-1") ![alt-text-2](image2.png "title-2")
+ ![ipv4](../tree/master/img/Masternode_ipv4.png "Masternode_ipv4") ![ipv6](../tree/master/img/Masternode_ipv6.png "Masternode_ipv6")
 
 
 
