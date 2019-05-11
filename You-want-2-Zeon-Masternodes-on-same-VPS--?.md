@@ -1,4 +1,8 @@
 ## No problem !!!
+git clone https://github.com/Pubfred/Zeon_Master_setup.git
+
+cd Zeon_Master_setup
+
 
 # 1 : Install one Masternode
 First Install one Masternode Ipv4 or IPv6 : 
