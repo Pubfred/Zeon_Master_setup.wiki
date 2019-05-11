@@ -30,6 +30,8 @@ sudo  echo "zeond2='zeond -datadir=~/.zeon2 -daemon'" >>  ~/.bash_aliases
 
 . ~/.bash_aliases
 
+      (do not forget the dot  . ~/.bash_aliases )
+     
 # 2 : Install the second Masternode
     bash Zeon_Master_setup_ipv6.sh
 
