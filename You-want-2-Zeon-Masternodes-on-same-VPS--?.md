@@ -1,4 +1,10 @@
 ## No problem !!!
+
+First choose a VPS provider with IPV6 like Vultr 
+
+<a href="https://www.vultr.com/?ref=7587756"><img src="/img/vultr_35.png"></a>
+
+
 git clone https://github.com/Pubfred/Zeon_Master_setup.git
 
 cd Zeon_Master_setup
