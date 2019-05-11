@@ -24,7 +24,7 @@ zeon-cli stop
 
 mv $HOME/.zeon  $HOME/.zeon2
 
-sudo  echo "zeon-cli2='zeon-cli -datadir=~/.zeon2'" >>  ~/.bash_aliases
+sudo  echo "zeoncli2='zeon-cli -datadir=~/.zeon2'" >>  ~/.bash_aliases
 
 sudo  echo "zeond2='zeond -datadir=~/.zeon2 -daemon'" >>  ~/.bash_aliases
 
