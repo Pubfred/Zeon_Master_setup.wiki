@@ -9,7 +9,7 @@ First Install one Masternode Ipv4 or IPv6 :
 
 zeon-cli stop
 
-mv ~/.zeon  ~/.zeon2
+mv $HOME/.zeon  $HOME/.zeon2
 
 sudo  echo "zeon-cli2='zeon-cli -datadir=~/.zeon2'" >>  ~/.bash_aliases
 
