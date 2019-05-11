@@ -2,6 +2,7 @@
 
 # 1 : Install one Masternode
 First Install one Masternode Ipv4 or IPv6 : 
+
     bash Zeon_Master_setup_ipv4.sh
 
 # 2 : Type this commands (one at a time )
@@ -24,7 +25,8 @@ zeond2
 
 # Easy , right ? 
 
-To monitor synced status and masternode activation 
+To monitor synced status and masternode activation
+ 
 bash nodemon.sh 10   (for first masternode )
 
 bash nodemon.sh 10  2  (for second masternode ) 
