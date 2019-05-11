@@ -19,7 +19,12 @@ git clone https://github.com/Pubfred/Zeon_Master_setup.git
 
 cd Zeon_Master_setup
 
-bash Zeon_Master_setup.sh
+For and IPV4 masternode :
+bash Zeon_Master_setup_ipv4.sh
+
+For and IPV6 masternode :
+bash Zeon_Master_setup_ipv6.sh
+
 
 You will get this :
 ![Screenshot](https://github.com/Pubfred/Zeon_hex/blob/master/png/Mas_setup_1.png)
