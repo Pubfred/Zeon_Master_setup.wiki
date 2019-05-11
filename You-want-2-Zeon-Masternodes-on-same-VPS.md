@@ -14,7 +14,7 @@ cd Zeon_Master_setup
 
 
 # 1 : Install one Masternode
-First Install one Masternode Ipv4 or IPv6 : 
+First Install one Masternode (Ipv4 or IPv6) : 
 
     bash Zeon_Master_setup_ipv4.sh
 
