@@ -22,11 +22,14 @@ sudo  echo "zeond2='zeond -datadir=~/.zeon2 -daemon'" >>  ~/.bash_aliases
 # 3 : Type this commands 
 zeond2
 
-Easy , right ? 
+# Easy , right ? 
 
 To monitor synced status and masternode activation 
 bash nodemon.sh 10   (for first masternode )
-bash nodemon.sh 10  2  (for second masternode )  
+
+bash nodemon.sh 10  2  (for second masternode ) 
+
+ 
 
 
 
