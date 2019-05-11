@@ -49,7 +49,7 @@ bash nodemon.sh 10   (for first masternode )
 
 bash nodemon.sh 10  2  (for second masternode ) 
 
- 
+ ![alt-text-1](image1.png "title-1") ![alt-text-2](image2.png "title-2")
 
 
 
