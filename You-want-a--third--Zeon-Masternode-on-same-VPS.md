@@ -8,30 +8,30 @@ You have already installed 2 Masternodes , right ?
 
       zeoncli2 stop 
 
-mv $HOME/.zeon  $HOME/.zeon3
+      mv $HOME/.zeon  $HOME/.zeon3
 
-sudo  echo "alias zeoncli3='zeon-cli -datadir=$HOME/.zeon3'" >>  ~/.bash_aliases
+      sudo  echo "alias zeoncli3='zeon-cli -datadir=$HOME/.zeon3'" >>  ~/.bash_aliases
 
-sudo  echo "alias zeond3='zeond -datadir=$HOME/.zeon3 -daemon'" >>  ~/.bash_aliases
+      sudo  echo "alias zeond3='zeond -datadir=$HOME/.zeon3 -daemon'" >>  ~/.bash_aliases
 
-. ~/.bashrc
+      . ~/.bashrc
 
 # 2 : Install the Third Masternode
 
       bash generate_ipv6_address.sh
 
 # 3 : Type this commands 
-zeond2
+      zeond2
 
-zeond3
+      zeond3
 
-(crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon3 -daemon") | sort - | uniq - | crontab - 
+     (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon3 -daemon") | sort - | uniq - | crontab - 
 
 # Easy , right ? 
 
 To monitor synced status and masternode activation
 
-bash nodemon.sh 10  3  (for third masternode ) 
+     bash nodemon.sh 10  3  (for third masternode ) 
 
 
 
