@@ -38,7 +38,7 @@ sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_alia
 # 3 : Type this commands 
 zeond2
 
-(crontab -l ; echo "@reboot sleep 30 && zeond2") | sort - | uniq - | crontab - 
+(crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon2 -daemon") | sort - | uniq - | crontab - 
 
 
 # Easy , right ? 
