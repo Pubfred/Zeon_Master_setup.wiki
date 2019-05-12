@@ -25,7 +25,7 @@ You have already installed 2 Masternodes , right ?
 
       zeond3
 
-     (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon3 -daemon") | sort - | uniq - | crontab - 
+ (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon3 -daemon") | sort - | uniq - | crontab - 
 
 # Easy , right ? 
 
