@@ -36,18 +36,19 @@ First Install one Masternode (Ipv4 or IPv6) :
     bash Zeon_Master_setup_ipv6.sh
 
 # 3 : Type this commands 
-   zeond2
 
-   (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon2 -daemon") | sort - | uniq - | crontab - 
+    zeond2
+
+    (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon2 -daemon") | sort - | uniq - | crontab - 
 
 
 # Easy , right ? 
 
 To monitor synced status and masternode activation
  
-   bash nodemon.sh 10   (for first masternode )
+    bash nodemon.sh 10   (for first masternode )
 
-   bash nodemon.sh 10  2  (for second masternode ) 
+    bash nodemon.sh 10  2  (for second masternode ) 
 
  ![ipv4](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv4.png "Masternode_ipv4") ![ipv6](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv6.png "Masternode_ipv6")
 
