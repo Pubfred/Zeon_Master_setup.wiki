@@ -4,9 +4,9 @@ You have already installed 2 Masternodes , right ?
 
 
 # 1 : Type this commands (one at a time )
-zeon-cli stop
+      zeon-cli stop
 
-zeoncli2 stop 
+      zeoncli2 stop 
 
 mv $HOME/.zeon  $HOME/.zeon3
 
@@ -27,6 +27,11 @@ zeond3
 
 (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon3 -daemon") | sort - | uniq - | crontab - 
 
+# Easy , right ? 
+
+To monitor synced status and masternode activation
+
+bash nodemon.sh 10  3  (for third masternode ) 
 
 
 
