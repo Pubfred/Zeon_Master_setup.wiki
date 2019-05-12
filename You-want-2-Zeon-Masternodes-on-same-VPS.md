@@ -20,15 +20,15 @@ First Install one Masternode (Ipv4 or IPv6) :
 
 # 2 : Type this commands (one at a time )
 
-   zeon-cli stop
+    zeon-cli stop
 
-   mv $HOME/.zeon  $HOME/.zeon2
+    mv $HOME/.zeon  $HOME/.zeon2
 
-   sudo  echo "alias zeoncli2='zeon-cli -datadir=$HOME/.zeon2'" >>  ~/.bash_aliases
+    sudo  echo "alias zeoncli2='zeon-cli -datadir=$HOME/.zeon2'" >>  ~/.bash_aliases
 
-   sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_aliases
+    sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_aliases
 
-   . ~/.bashrc
+    . ~/.bashrc
 
       (do not forget the dot  . ~/.bashrc )
      
