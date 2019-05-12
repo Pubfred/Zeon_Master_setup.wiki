@@ -19,6 +19,7 @@ You have already installed 2 Masternodes , right ?
 # 2 : Install the Third Masternode
 
       bash generate_ipv6_address.sh
+           (On Ubuntu 16.04 an upgrade will be necessary and proposed )
 
 # 3 : Type this commands 
       zeond2
