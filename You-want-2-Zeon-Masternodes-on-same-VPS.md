@@ -8,9 +8,9 @@ Do not forget to enable IPV6
 
 <a href="https://www.vultr.com/?ref=7568725"><img src="https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Enable_ipv6.png"></a>
 
-git clone https://github.com/Pubfred/Zeon_Master_setup.git
+     git clone https://github.com/Pubfred/Zeon_Master_setup.git
 
-cd Zeon_Master_setup
+     cd Zeon_Master_setup
 
 
 # 1 : Install one Masternode
@@ -20,15 +20,15 @@ First Install one Masternode (Ipv4 or IPv6) :
 
 # 2 : Type this commands (one at a time )
 
-zeon-cli stop
+   zeon-cli stop
 
-mv $HOME/.zeon  $HOME/.zeon2
+   mv $HOME/.zeon  $HOME/.zeon2
 
-sudo  echo "alias zeoncli2='zeon-cli -datadir=$HOME/.zeon2'" >>  ~/.bash_aliases
+   sudo  echo "alias zeoncli2='zeon-cli -datadir=$HOME/.zeon2'" >>  ~/.bash_aliases
 
-sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_aliases
+   sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_aliases
 
-. ~/.bashrc
+   . ~/.bashrc
 
       (do not forget the dot  . ~/.bashrc )
      
@@ -36,18 +36,18 @@ sudo  echo "alias zeond2='zeond -datadir=$HOME/.zeon2 -daemon'" >>  ~/.bash_alia
     bash Zeon_Master_setup_ipv6.sh
 
 # 3 : Type this commands 
-zeond2
+   zeond2
 
-(crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon2 -daemon") | sort - | uniq - | crontab - 
+   (crontab -l ; echo "@reboot sleep 30 && zeond -datadir=$HOME/.zeon2 -daemon") | sort - | uniq - | crontab - 
 
 
 # Easy , right ? 
 
 To monitor synced status and masternode activation
  
-bash nodemon.sh 10   (for first masternode )
+   bash nodemon.sh 10   (for first masternode )
 
-bash nodemon.sh 10  2  (for second masternode ) 
+   bash nodemon.sh 10  2  (for second masternode ) 
 
  ![ipv4](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv4.png "Masternode_ipv4") ![ipv6](https://github.com/Pubfred/Zeon_Master_setup/blob/master/img/Masternode_ipv6.png "Masternode_ipv6")
 
